@@ -1,7 +1,7 @@
 ## The following students worked on assignment 1:
 
 * Yutaka Oishi (Taks0708)
-    * Created documentation (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md)
+    * Created documentation (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, Endpoints page on Wiki)
     * Added SonarCloud and Snyk checks 
     * Created current balance component
     * Created login/signup pages along with storing the user token
