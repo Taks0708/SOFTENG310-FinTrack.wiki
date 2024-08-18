@@ -8,3 +8,17 @@
     * Started the basic routing of the pages
     * Created functions to filter transaction based on when they were created
     * Minor bug fixes
+
+* Charles Leng (clen678)
+    * removing react default code #10
+    * Updating tailwind config file to provide global styles #64
+    * Adding transaction log component to dashboard #67
+    * Adding dashboard skeleton layout #70
+    * adding add/delete transaction buttons to dashboard #72
+    * Adding currency selection drop-down and functionality #79
+    * fixing styling issues in transaction log component #83
+    * Current balance currency update - adding currency conversion to balance component #84
+    * Current balance currency update patch - changes made for codestyle bot #85
+    * Improving dashboard styling and transaction log paging and fix balance fetch #95
+    * Update transaction log UI when adding/removing transactions #101
+    * Refactoring backend transaction filtering #107
