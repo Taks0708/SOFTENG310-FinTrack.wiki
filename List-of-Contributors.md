@@ -22,6 +22,8 @@
     * Improving dashboard styling and transaction log paging and fix balance fetch #95
     * Update transaction log UI when adding/removing transactions #101
     * Refactoring backend transaction filtering #107
+    * Fix backend crashing #116
+
 * Randy Leean Dayrit (vonner04) 
     * Added Core Functionalities: 
       * Savings Goal Component 
