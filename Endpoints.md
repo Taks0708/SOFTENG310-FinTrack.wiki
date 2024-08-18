@@ -4,7 +4,7 @@ If the endpoint has `REQUIRES VERIFICATION` above it, it means that a valid toke
 
 Once a user is logged in, the token should automatically be passed in with any requests made. This can be see in `src/frontend/App.js`.
 
-To create new endpoints, please place all database interaction code (e.g. interacting with the database via SQL) in `backend\src\services`, create functions that will be called by the endpoint in `backend/src/controllers/` and register the function with an endpoint at `backend/src/routes`
+To create new endpoints, please place all database interaction code (e.g. interacting with the database via SQL) in `backend/src/services`, create functions that will be called by the endpoint in `backend/src/controllers` and register the function with an endpoint at `backend/src/routes`
 
 ## User Endpoints 
 If you want to add more user endpoints, follow the convention of: `/user/{the desired endpoint}`.
