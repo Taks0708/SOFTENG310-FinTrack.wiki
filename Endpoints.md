@@ -13,7 +13,7 @@ These new endpoints should be registered in `backend/src/routes/users.js`. The a
 
 <br />
 
-`http://localhost:4000/user/login`
+### `http://localhost:4000/user/login`
 
 Accepted requests:
 * **POST**: Logs the user in and returns verification token in the response , this token is used to identify the user. 
@@ -25,7 +25,7 @@ Accepted requests:
  
 <br />
 
-`http://localhost:4000/user/signup`
+### `http://localhost:4000/user/signup`
 
 Accepted requests:
 * **POST**: Creates a new account with the email and password sent and returns a verification token in the response. If the account already exists, an unsuccessful response is returned instead.
@@ -36,7 +36,7 @@ Accepted requests:
 
 <br />
 
-`http://localhost:4000/user/balance`
+### `http://localhost:4000/user/balance`
 
 **`REQUIRES VERIFICATION`**
 
@@ -50,7 +50,7 @@ Accepted requests:
 
 <br />
 
-`http://localhost:4000/user/goal`
+### `http://localhost:4000/user/goal`
 
 **`REQUIRES VERIFICATION`**
 
@@ -71,7 +71,7 @@ These new endpoints should be registered in `src/backend/routes/transactions.js`
 <br />
 
 
-`http://localhost:4000/transaction`
+### `http://localhost:4000/transaction`
 
 **`REQUIRES VERIFICATION`**
 
@@ -86,7 +86,7 @@ Accepted requests:
 <br />
 
 
-`http://localhost:4000/transaction/page/:pagenumber`
+### `http://localhost:4000/transaction/page/:pagenumber`
 
 **`REQUIRES VERIFICATION`**
 
@@ -100,7 +100,7 @@ Accepted requests:
 
 <br />
 
-`http://localhost:4000/transaction/:transactionID`
+### `http://localhost:4000/transaction/:transactionID`
 
 **`REQUIRES VERIFICATION`**
 
