@@ -31,5 +31,18 @@
     * Created not found page 
     * Fixing synchronising and update issues with transactions
    
+
+* Teaghan Eveleigh (neve572)
+   * Created backend Api logic including the following endpoints #20
+      * getting transactions by page
+      * users Signing in and signing up 
+      * creating user transactions which change the balance
+      * updating user balance and user saving goal
+      * getting user saving goal and user balance
+   * Added environment variable functionality to backend using a .env file #23
+   * Touched up backend to follow best practices in accordance with API best practices and endpoints #27
+   * commented the backend #55
+   * Added additional endpoint to get all transactions #103
+
 ***
 
