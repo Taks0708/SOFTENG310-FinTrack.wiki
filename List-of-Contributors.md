@@ -44,5 +44,16 @@
    * commented the backend #55
    * Added additional endpoint to get all transactions #103
 
+* Ewan Gibbs (ewang2003)
+    * Created initial design for website
+    * Set up testing dependencies
+    * Created tests for backend controller classes
+    * Created tests for backend services classes
+
+* Liam Black (LiamB94)
+    * Created header of dashboard
+    * Created financial metrics modal
+    * Created financial metrics calculation code
+
 ***
 
