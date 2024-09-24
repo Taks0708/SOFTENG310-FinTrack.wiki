@@ -36,3 +36,20 @@ Present: Everyone
 * Basically just discussed how the project is going
 * Created new issues for any new features and changes we talked about
 * Much shorter meeting this time, since we're pretty much just working on finishing the issues we created.
+
+## 17th September 2024
+
+Present: Everyone
+* Fixed the schema creation syntax (critical errors)
+* Onboarding for the project
+* Assigned the first tasks
+* Found some bugs and created issues
+
+
+## 24th September 2024
+
+Present: Everyone
+
+* Described future goals
+* Checked up on how everything was going
+* Assigned new tasks for the next week
