@@ -63,4 +63,5 @@ Present: Everyone
 
 * Created issues for new enhancements/features discussed
 * Checked up on how everything was going
+* Researched libraries to be used for the graphic representation
 * Assigned new issues for this week
