@@ -23,6 +23,7 @@ Present: Everyone
 * Started creating a basic design for the frontend 
 * Gave out tasks so everyone knows what to start working on
 
+# Assignment 2
 ## 8th August 2024
 Present: Everyone
 * Meeting is on a Thursday this time since most people were busy this Wednesday
@@ -53,3 +54,13 @@ Present: Everyone
 * Described future goals
 * Checked up on how everything was going
 * Assigned new tasks for the next week
+
+
+
+## 30th September 2024
+
+Present: Everyone
+
+* Created issues for new enhancements/features discussed
+* Checked up on how everything was going
+* Assigned new issues for this week
