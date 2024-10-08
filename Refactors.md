@@ -1,0 +1,1 @@
+During the second-half of this project's development, we did multiple refactors to optimise the application.
