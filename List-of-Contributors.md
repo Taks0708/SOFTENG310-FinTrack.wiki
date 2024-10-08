@@ -1,4 +1,4 @@
-## The following students worked on assignment 1:
+## The following students worked on Assignment 1:
 
 * Yutaka Oishi (Taks0708)
     * Created documentation (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, Endpoints page on Wiki)
@@ -57,4 +57,11 @@
 
 ***
 
-## The following students worked on assignment 1:
+## The following students worked on Assignment 2:
+
+* Chris Valenzuela (cval893)
+    * Created meeting minutes for each meeting
+    * Created total number of pages on the bottom
+    * Fixed the display of title rather than description for the transaction log
+    * Refactored financial metrics as backend API call
+    * Minor bug fixes
