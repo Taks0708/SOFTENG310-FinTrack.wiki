@@ -65,3 +65,10 @@
     * Fixed the display of title rather than description for the transaction log
     * Refactored financial metrics as backend API call
     * Minor bug fixes
+
+* Jin Young Oh (joh748)
+    * Changed database
+    * Changed progress bar
+    * Created connection to Gemini API 
+    * Created more backend testing
+    * Minor bug fixes
