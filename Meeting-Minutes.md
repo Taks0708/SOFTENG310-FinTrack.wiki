@@ -55,8 +55,6 @@ Present: Everyone
 * Checked up on how everything was going
 * Assigned new tasks for the next week
 
-
-
 ## 30th September 2024
 
 Present: Everyone
@@ -65,3 +63,10 @@ Present: Everyone
 * Checked up on how everything was going
 * Researched libraries to be used for the graphic representation
 * Assigned new issues for this week
+
+## 8th October 2024
+
+* Finished final tasks for the milestone
+* Completed design rehaul
+* Added AI Assistant to the dashboard
+* Most issues have been closed
