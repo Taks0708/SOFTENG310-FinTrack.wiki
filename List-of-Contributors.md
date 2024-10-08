@@ -72,3 +72,9 @@
     * Created connection to Gemini API 
     * Created more backend testing
     * Minor bug fixes
+
+* Alex Pullen (apul710)
+    * Created graph visualisation displaying transaction history #168/#211
+    * Fixed issues with Sonarlint and Snyk checks #155
+    * Handled edge cases for transaction inputs #142
+    * Fixed issues with asynchronous duplication of add/delete operations #137/#146
