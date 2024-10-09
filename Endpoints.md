@@ -112,3 +112,12 @@ Accepted requests:
     * No request body needed.
     * Returns an object with no relevant fields.
 
+### `http://localhost:4000/transaction/:transactionID`
+
+Path Parameters: 
+* **transactionID**: The ID of the transaction you want to edit. Remember that you can get a transaction's ID from the array returned by certain endpoints after a GET request.
+
+Accepted requests:
+* **PUT**: edits the transaction associated with the user that has the transaction ID specified. This will update the balance accordingly
+    * Request body should be a JSON object with the fields: `amount, title, description`
+    * Returns an object with no relevant fields.
