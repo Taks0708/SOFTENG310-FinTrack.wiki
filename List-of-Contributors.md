@@ -91,3 +91,13 @@
     * Created loading animation during initial load #191
     * Created loading animation whilst waiting for transaction to load when switching pages #174/#198
     * Created sign out functionality #158
+
+* Benjamin Hume (bhum783)
+    * Refactored TailWind into CSS
+    * Created central Axios API utility suite
+    * Created central currency conversion utility suite
+    * Added currency icon change based on selected currency
+    * Redesigned front-end
+    * Implemented front-end redesign
+    * Fixed currency conversion across application
+    * Wrote webpage paragraphs
