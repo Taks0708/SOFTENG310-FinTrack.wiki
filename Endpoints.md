@@ -159,7 +159,3 @@ Accepted requests:
 * **POST**: Retrieves a lucky piece of advice.
     * No request body needed
     * Returns a `result` object with the advice.
-
-### Notes
-- Ensure that requests to these endpoints include a valid token for verification.
-- Implement error handling in your controller functions to manage any issues that arise during request processing.
