@@ -87,3 +87,7 @@
     * Added endpoint test
     * Fixed errors around entering amounts
 
+* Lara Lamont (llam280)
+    * Created loading animation during initial load #191
+    * Created loading animation whilst waiting for transaction to load when switching pages #174/#198
+    * Created sign out functionality #158
