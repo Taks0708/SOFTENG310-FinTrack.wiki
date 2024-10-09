@@ -78,3 +78,12 @@
     * Fixed issues with Sonarlint and Snyk checks #155
     * Handled edge cases for transaction inputs #142
     * Fixed issues with asynchronous duplication of add/delete operations #137/#146
+
+* Tom Devonshire (tdev429)
+    *Created edit function
+    *created transaction details popup
+    *Remade and improved on transaction metrics
+    *Added verification to sign up
+    *Added endpoint test
+    *fixed errors around entering amounts
+
