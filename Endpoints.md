@@ -121,3 +121,13 @@ Accepted requests:
 * **PUT**: edits the transaction associated with the user that has the transaction ID specified. This will update the balance accordingly
     * Request body should be a JSON object with the fields: `amount, title, description`
     * Returns an object with no relevant fields.
+
+### `http://localhost:4000/transaction/metrics`
+
+Path Parameters: 
+* N/A
+
+Accepted requests:
+* **GET**: Returns two JSON objects:
+    *  `monthlyMetrics`, which includes the monthly spending, monthly income, percentage spent, and percentage saved
+    *  `lifetimeMetrics`, which includes the total spending and total income
