@@ -131,3 +131,35 @@ Accepted requests:
 * **GET**: Returns two JSON objects:
     *  `monthlyMetrics`, which includes the monthly spending, monthly income, percentage spent, and percentage saved
     *  `lifetimeMetrics`, which includes the total spending and total income
+
+## Gemini Endpoints 
+If you want to add more Gemini API endpoints, follow the convention of: `/api/{the desired endpoint}`.
+If you want to add another API endpoint, recommend the convention of: `/other_api_name/{the desired endpoint}`.
+
+These new endpoints should be registered in `backend/src/routes/luckyAdviser.js`. The actual function associated with said endpoint should be placed in `backend/src/controllers/luckyAdviserController.js`.
+
+<br />
+
+### `http://localhost:4000/api/generate-response`
+
+**`REQUIRES VERIFICATION`**
+
+Accepted requests:
+* **POST**: Generates a response based on the provided prompt.
+    * Request body should be a JSON object with the field: `prompt`
+    * Returns a `result` object with the generated response.
+
+<br />
+
+### `http://localhost:4000/api/lucky-advice`
+
+**`REQUIRES VERIFICATION`**
+
+Accepted requests:
+* **POST**: Retrieves a lucky piece of advice.
+    * No request body needed
+    * Returns a `result` object with the advice.
+
+### Notes
+- Ensure that requests to these endpoints include a valid token for verification.
+- Implement error handling in your controller functions to manage any issues that arise during request processing.
